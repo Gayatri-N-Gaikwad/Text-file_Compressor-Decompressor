@@ -110,4 +110,4 @@ Text-file_Compressor-Decompressor/
 
 *   **Gayatri Gaikwad**
 *   **Email**: [gayatrig009@gmail.com](mailto:gayatrig009@gmail.com)
-*   **LinkedIn**: [Gayatri Gaikwad](https://www.linkedin.com/in/gayatri-gaikwad-placeholder)
+*   **LinkedIn**: [Gayatri Gaikwad](https://www.linkedin.com/in/gayatri-gaikwad-488087277/)
